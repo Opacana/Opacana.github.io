@@ -1,6 +1,6 @@
 ﻿{
     "name": "Galaxy\u2019s Fate",
-    "formats": "Revolution",
+    "formats": "",
     "image_type": "png",
     "draft_structure": "play booster",
     "unpreviewed": "card back",
@@ -267,8 +267,8 @@
             "number": 20,
             "color_identity": "W",
             "cost": "{1}{W}",
-            "rules_text": "When this enchantment enters the battlefield, exile target nonland permanent you don't control if its mana value is 2 or less or if you control two or more enchantments.",
-            "flavor_text": "[i]With the gas giant's magnetic fields disrupting all but the biggest ships, the ice moon of Savnok made a perfect prison without bars.[/i]",
+            "rules_text": "When Sanctum of Repression enters, exile target nonland permanent you don't control until Sanctum of Repression leaves the battlefield if you control three or more enchantments or that permanent's mana value is 3 or less.",
+            "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
@@ -278,7 +278,7 @@
             "alias": "",
             "position": "12",
             "rotated": false,
-            "notes": ""
+            "notes": "Former flavor text: With the gas giant's magnetic fields disrupting all but the biggest ships, the ice moon of Savnok made a perfect prison without bars.\n\nNovember 29th, 2026: Wording changed to accommodate addition of missing clause to return the exiled thing when this leaves. Also included change to not be able to target your own things."
         },
         {
             "card_name": "Amidst the Iski Birds",
@@ -491,14 +491,14 @@
             "notes": ""
         },
         {
-            "card_name": "Defensive Routine",
+            "card_name": "Defensive Subroutine",
             "color": "U",
             "rarity": "common",
-            "type": "Instant",
+            "type": "Sorcery",
             "number": 51,
             "color_identity": "U",
-            "cost": "{U}",
-            "rules_text": "Target creature you control gets +0/+2 and gains hexproof until end of turn.\nPreserve {2}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]",
+            "cost": "{1}{U}",
+            "rules_text": "Untap target creature you control. It gets +0/+3 until your next turn.\nPreserve {3}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -509,7 +509,7 @@
             "alias": "",
             "position": "23",
             "rotated": false,
-            "notes": ""
+            "notes": "November 25th, 2026: Redesigned it to untap a creature you control and give it +0/+3 until your next turn, but changed to only a SORCERY. Also changed costs from U cast / 2U Preserve to 1U cast / 3U Preserve. \nLastly, changed card's name from 'Defensive Routine' to 'Defensive Subroutine'."
         },
         {
             "card_name": "Acting on Omens",
@@ -1523,7 +1523,7 @@
             "card_name": "Flux Alignment",
             "color": "G",
             "rarity": "common",
-            "type": "Enchantment",
+            "type": "Enchantment \u2014 Aura",
             "number": 172,
             "color_identity": "G",
             "cost": "{2}{G}",
@@ -1779,7 +1779,7 @@
             "number": 54,
             "color_identity": "U",
             "cost": "{2}{U}",
-            "rules_text": "Reach, vigilance\nWhen this creature deals combat damage to an opponent or planeswalker, surveil 2.\nPreserve {2}{U}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]",
+            "rules_text": "Reach, vigilance\nWhenever this creature deals combat damage to an opponent or planeswalker, surveil 2.\nPreserve {2}{U}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "2/3",
             "special_text": "",
@@ -1790,7 +1790,7 @@
             "alias": "",
             "position": "84",
             "rotated": false,
-            "notes": ""
+            "notes": "December 9th, 2026: Changed 'when' in on-damage ability to proper form 'whenever'."
         },
         {
             "card_name": "Chief Technomancer",
@@ -3226,9 +3226,9 @@
             "rarity": "mythic",
             "type": "Legendary Enchantment Artifact",
             "number": 176,
-            "color_identity": "G",
+            "color_identity": "WUG",
             "cost": "{2}{G}{G}",
-            "rules_text": "When this permanent enters, shuffle your graveyard into your library, then draw a card.\nPermanent cards in your graveyard have Preserve {G}. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i]",
+            "rules_text": "When this permanent enters, shuffle your graveyard into your library, then draw a card.\nNoncreature artifact, battle, and planeswalker cards in your graveyard have Preserve {G}{U}. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i]\nNonland creature and enchantment cards in your graveyard have Preserve {G}{W}.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3239,7 +3239,7 @@
             "alias": "",
             "position": "153",
             "rotated": false,
-            "notes": ""
+            "notes": "December 3rd, 2026: Changed preserve-granting ability to cost GU or GW, instead of always just G. This reinforces flavor, and makes it a bit more cumbersome to fully exploit by forcing the user to into at least two colors, and not in black or red base (colors with good discard outlets)."
         },
         {
             "card_name": "Lightborne Psyker",
@@ -3816,7 +3816,7 @@
             "number": 259,
             "color_identity": "W",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {W}.\n{W}, {T}: Target creature you control gains lifelink until end of turn. Sacrifice this land, then surveil 1.",
+            "rules_text": "This land enters tapped.\n{T}: Add {W}.\n{W}, {T}, Sacrifice this land: Target creature you control gains lifelink until end of turn, then surveil 1.",
             "flavor_text": "[i]On Eugata, Vervennism lasted far longer than any of the planet's other religions.[/i]",
             "pt": "",
             "special_text": "",
@@ -3827,7 +3827,7 @@
             "alias": "",
             "position": "181",
             "rotated": false,
-            "notes": "Oct. 28th, 2026: Activation cost reduced from 1W to just W after comparing to general canon precedent.\n\nNovember 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead."
+            "notes": "Oct. 28th, 2026: Activation cost reduced from 1W to just W after comparing to general canon precedent.\n\nNovember 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead.\n\nDecember 9th, 2026: Rolled sacrifice into the cost instead of effect."
         },
         {
             "card_name": "Polar Astronomy Base",
@@ -3837,7 +3837,7 @@
             "number": 260,
             "color_identity": "U",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {U}.\n{1}{U}, {T}: Draw a card. Sacrifice this land, then surveil 1.",
+            "rules_text": "This land enters tapped.\n{T}: Add {U}.\n{1}{U}, {T}, Sacrifice this land: Draw a card, then surveil 1.",
             "flavor_text": "[i]Sites free of industrial or \u2018magical' pollution were ideal for learning yet more about the universe.[/i]",
             "pt": "",
             "special_text": "",
@@ -3848,7 +3848,7 @@
             "alias": "",
             "position": "182",
             "rotated": false,
-            "notes": "Oct. 28th, 2026: Activation cost reduced from 2U to 1U, after comparing it to canon card The Surgical Bay.\n\nNovember 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead."
+            "notes": "Oct. 28th, 2026: Activation cost reduced from 2U to 1U, after comparing it to canon card The Surgical Bay.\n\nNovember 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead.\n\nDecember 9th, 2026: Rolled sacrifice into the cost instead of effect."
         },
         {
             "card_name": "Profane Base",
@@ -3858,7 +3858,7 @@
             "number": 261,
             "color_identity": "B",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {B}.\n{1}{B}, {T}: Target creature gets -1/-1 until end of turn. Sacrifice this land, then surveil 1. Activate only as a sorcery.",
+            "rules_text": "This land enters tapped.\n{T}: Add {B}.\n{1}{B}, {T}, Sacrifice this land: Target creature gets -1/-1 until end of turn, then you surveil 1. Activate only as a sorcery.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3869,7 +3869,7 @@
             "alias": "",
             "position": "183",
             "rotated": false,
-            "notes": "Oct. 28th, 2026: Activation cost reduced from 2B to 1B after comparing it to canon card Grasping Dunes.\n\nNovember 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead."
+            "notes": "Oct. 28th, 2026: Activation cost reduced from 2B to 1B after comparing it to canon card Grasping Dunes.\n\nNovember 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead.\n\nDecember 9th, 2026: Rolled sacrifice into the cost instead of effect."
         },
         {
             "card_name": "Infernus Base",
@@ -3879,7 +3879,7 @@
             "number": 258,
             "color_identity": "R",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {R}.\n{3}{R}, {T}: This land deals 2 damage to any target. Sacrifice this land, then surveil 1.",
+            "rules_text": "This land enters tapped.\n{T}: Add {R}.\n{3}{R}, {T}, Sacrifice this land: This land deals 2 damage to any target, then you surveil 1. Activate only as a sorcery.",
             "flavor_text": "[i]It was a hard, dangerous, and lucrative place to work.[/i]",
             "pt": "",
             "special_text": "",
@@ -3890,7 +3890,7 @@
             "alias": "",
             "position": "184",
             "rotated": false,
-            "notes": "November 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead."
+            "notes": "November 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead.\n\nDecember 9th, 2026: CONSIDER changing name to 'Pyral Base' to make the whole 5-cycle start with P...\n\nDecember 9th: Added sorcery-speed restriction to its sac ability, and like rest of cycle, rolled sacrifice into the cost."
         },
         {
             "card_name": "Refreshment Base",
@@ -3900,7 +3900,7 @@
             "number": 262,
             "color_identity": "G",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {G}.\n{2}{G}, {T}: Target creature gets +3/+3 until end of turn. Sacrifice this land, then surveil 1. Activate only as a sorcery.",
+            "rules_text": "This land enters tapped.\n{T}: Add {G}.\n{2}{G}, {T}, Sacrifice this land: Target creature you control gets +3/+3 until end of turn, then you surveil 1. Activate only as a sorcery.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3911,7 +3911,7 @@
             "alias": "",
             "position": "185",
             "rotated": false,
-            "notes": "November 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead."
+            "notes": "November 22nd, 2026: Whole five-cycle changed by removing self-damage aspect and changing them to enter tapped instead.\n\nDecember 9th, 2026: CONSIDER changing name to 'Porter Base' to make the whole 5-cycle start with P...\n\nDecember 9th, 2026: Rolled sacrifice into the cost instead of effect, and restricted target to a creature you control."
         },
         {
             "card_name": "Brassine, Imperial Capitol City",
@@ -4551,7 +4551,7 @@
             "number": 232,
             "color_identity": "UB",
             "cost": "{1}{U}{B}",
-            "rules_text": "When you surveil, create a Treasure token. This triggers only once each turn.\nWhenever this creature attacks, surveil 2.",
+            "rules_text": "Whenever you surveil, create a Treasure token. This triggers only once each turn.\nWhenever this creature attacks, surveil 2.",
             "flavor_text": "[i]His expertise was obtaining items for his clients, whether the items lay at the bottom of a sea or in a rival's vault.[/i]",
             "pt": "2/3",
             "special_text": "",
@@ -4562,7 +4562,7 @@
             "alias": "",
             "position": "216",
             "rotated": false,
-            "notes": "payoff"
+            "notes": "payoff\n\nDecember 9th, 2026: Changed the 'when' in the first ability to proper form 'whenever'."
         },
         {
             "card_name": "Roana Hansen, Malicious Heir",
@@ -5511,7 +5511,7 @@
             "number": 130,
             "color_identity": "R",
             "cost": "{1}{R}",
-            "rules_text": "Haste\nWhen Coria attacks, add {C}. This mana doesn't empty until end of turn.\nInterfuse with Scamp v2 [i](As a sorcery, if you both own and control Coria and a creature named Scamp v2, exile them, then interfuse them into Berek, Shock Dragon. You can Interfuse only once each turn.)[/i]",
+            "rules_text": "Haste\nWhenever Coria attacks, add {C}. This mana doesn't empty until end of turn.\nInterfuse with Scamp v2 [i](As a sorcery, if you both own and control Coria and a creature named Scamp v2, exile them, then interfuse them into Berek, Shock Dragon. You can Interfuse only once each turn.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "2/2",
             "special_text": "",
@@ -5534,7 +5534,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n"
+            "notes": "December 9th, 2026: Changed 'when' on the on-attack ability to the proper form 'whenever'.\n"
         },
         {
             "card_name": "Duvoch Forest Council",

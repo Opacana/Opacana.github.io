@@ -231,10 +231,10 @@
 			}
 		},
 		{
-			"name": "Defensive Routine",
+			"name": "Defensive Subroutine",
 			"rarity": "common",
-			"mana_cost": "{U}",
-			"type": "Instant",
+			"mana_cost": "{1}{U}",
+			"type": "Sorcery",
 			"collector_number": "51",
 			"image_uris": {
 				"en": "https://Opacana.github.io/sets/GXF-files/img/23.png"
@@ -724,7 +724,7 @@
 			"name": "Flux Alignment",
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
-			"type": "Enchantment",
+			"type": "Enchantment — Aura",
 			"collector_number": "172",
 			"image_uris": {
 				"en": "https://Opacana.github.io/sets/GXF-files/img/72.png"
@@ -3189,7 +3189,7 @@
 	8 Cunning Guardmage
 	8 Starlight Herald
 	8 Imperial Portal Agent
-	8 Defensive Routine
+	8 Defensive Subroutine
 	8 Acting on Omens
 	8 Extraordinary Epiphany
 	8 Madcap Experiments
@@ -3272,7 +3272,7 @@
 	8 Cunning Guardmage
 	8 Starlight Herald
 	8 Imperial Portal Agent
-	8 Defensive Routine
+	8 Defensive Subroutine
 	8 Acting on Omens
 	8 Extraordinary Epiphany
 	8 Madcap Experiments
@@ -3355,7 +3355,7 @@
 	12 Cunning Guardmage
 	12 Starlight Herald
 	12 Imperial Portal Agent
-	12 Defensive Routine
+	12 Defensive Subroutine
 	12 Acting on Omens
 	12 Extraordinary Epiphany
 	12 Madcap Experiments
@@ -3619,7 +3619,7 @@
 	6 Cunning Guardmage
 	6 Starlight Herald
 	6 Imperial Portal Agent
-	6 Defensive Routine
+	6 Defensive Subroutine
 	6 Acting on Omens
 	6 Extraordinary Epiphany
 	6 Madcap Experiments

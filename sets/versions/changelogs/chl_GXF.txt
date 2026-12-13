@@ -1,4 +1,78 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Defensive Subroutine added.
+
+Defensive Routine removed.
+
+Ice World Imprisonment
+rules_text: When this enchantment enters the battlefield, exile target nonland permanent you don't control if its mana value is 2 or less or if you control two or more enchantments. => When Sanctum of Repression enters, exile target nonland permanent you don't control until Sanctum of Repression leaves the battlefield if you control three or more enchantments or that permanent's mana value is 3 or less.
+
+Flux Alignment
+type: Enchantment => Enchantment — Aura
+
+Excavation's Hired Guard
+rules_text: Reach, vigilance
+When this creature deals combat damage to an opponent or planeswalker, surveil 2.
+Preserve {2}{U}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i] => Reach, vigilance
+Whenever this creature deals combat damage to an opponent or planeswalker, surveil 2.
+Preserve {2}{U}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]
+
+Hope, Rebirth Engine
+rules_text: When this permanent enters, shuffle your graveyard into your library, then draw a card.
+Permanent cards in your graveyard have Preserve {G}. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i] => When this permanent enters, shuffle your graveyard into your library, then draw a card.
+Noncreature artifact, battle, and planeswalker cards in your graveyard have Preserve {G}{U}. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i]
+Nonland creature and enchantment cards in your graveyard have Preserve {G}{W}.
+
+Pilgrimage Base
+rules_text: This land enters tapped.
+{T}: Add {W}.
+{W}, {T}: Target creature you control gains lifelink until end of turn. Sacrifice this land, then surveil 1. => This land enters tapped.
+{T}: Add {W}.
+{W}, {T}, Sacrifice this land: Target creature you control gains lifelink until end of turn, then surveil 1.
+
+Polar Astronomy Base
+rules_text: This land enters tapped.
+{T}: Add {U}.
+{1}{U}, {T}: Draw a card. Sacrifice this land, then surveil 1. => This land enters tapped.
+{T}: Add {U}.
+{1}{U}, {T}, Sacrifice this land: Draw a card, then surveil 1.
+
+Profane Base
+rules_text: This land enters tapped.
+{T}: Add {B}.
+{1}{B}, {T}: Target creature gets -1/-1 until end of turn. Sacrifice this land, then surveil 1. Activate only as a sorcery. => This land enters tapped.
+{T}: Add {B}.
+{1}{B}, {T}, Sacrifice this land: Target creature gets -1/-1 until end of turn, then you surveil 1. Activate only as a sorcery.
+
+Infernus Base
+rules_text: This land enters tapped.
+{T}: Add {R}.
+{3}{R}, {T}: This land deals 2 damage to any target. Sacrifice this land, then surveil 1. => This land enters tapped.
+{T}: Add {R}.
+{3}{R}, {T}, Sacrifice this land: This land deals 2 damage to any target, then you surveil 1. Activate only as a sorcery.
+
+Refreshment Base
+rules_text: This land enters tapped.
+{T}: Add {G}.
+{2}{G}, {T}: Target creature gets +3/+3 until end of turn. Sacrifice this land, then surveil 1. Activate only as a sorcery. => This land enters tapped.
+{T}: Add {G}.
+{2}{G}, {T}, Sacrifice this land: Target creature you control gets +3/+3 until end of turn, then you surveil 1. Activate only as a sorcery.
+
+Treasure Reclaimer
+rules_text: When you surveil, create a Treasure token. This triggers only once each turn.
+Whenever this creature attacks, surveil 2. => Whenever you surveil, create a Treasure token. This triggers only once each turn.
+Whenever this creature attacks, surveil 2.
+
+Coria, Firebrand Prodigy
+rules_text: Haste
+When Coria attacks, add {C}. This mana doesn't empty until end of turn.
+Interfuse with Scamp v2 [i](As a sorcery, if you both own and control Coria and a creature named Scamp v2, exile them, then interfuse them into Berek, Shock Dragon. You can Interfuse only once each turn.)[/i] => Haste
+Whenever Coria attacks, add {C}. This mana doesn't empty until end of turn.
+Interfuse with Scamp v2 [i](As a sorcery, if you both own and control Coria and a creature named Scamp v2, exile them, then interfuse them into Berek, Shock Dragon. You can Interfuse only once each turn.)[/i]
+
+
+VERSION 6 CHANGELOG
 ====================
 
 
