@@ -1,4 +1,172 @@
-﻿VERSION 7 CHANGELOG
+﻿VERSION 8 CHANGELOG
+====================
+
+
+
+Righteous Storm
+rules_text: Flash
+When this enchantment enters, it deals 5 damage to up to one target tapped creature.
+Whenever a creature attacks you, you gain 1 life. => Flash
+When this enchantment enters, it deals 5 damage to up to one target tapped creature.
+At the beginning of your end step, if you've cast an enchantment spell this turn, scry 1.
+
+Ice World Imprisonment
+rules_text: When Sanctum of Repression enters, exile target nonland permanent you don't control until Sanctum of Repression leaves the battlefield if you control three or more enchantments or that permanent's mana value is 3 or less. => When this permanent enters, exile target nonland permanent you don't control until this permanent leaves the battlefield if you control three or more enchantments or that permanent's mana value is 3 or less.
+
+Coup de Grace
+rules_text: This spell deals 1 damage to any target. This spell deals 3 damage this way instead if that target is a permanent that was dealt damage this turn.
+You gain life equal to the damage dealt this way. => Coup de Grace deals 1 damage to any target. Coup de Grace deals 3 damage this way instead if that target is a permanent that was dealt damage this turn.
+You gain life equal to the damage dealt this way.
+
+Circuit Overload
+rules_text: This spell deals 2 damage to any target. If a player or noncreature permanent is dealt damage this way, scry 1. => Circuit Overload deals 2 damage to any target. If a player or noncreature permanent is dealt damage this way, scry 1.
+
+Trigger the Detonator
+rules_text: Choose one —
+• This spell deals 2 damage to target permanent.
+• Exile target artifact.
+• Target creature you control gains Spiteful 2 until end of turn. [i](When that creature dies this turn, it deals 2 damage to each opponent.)[/i] => Choose one —
+• Trigger the Detonator deals 2 damage to target permanent.
+• Exile target artifact.
+• Target creature you control gains spiteful 2 until end of turn. [i](When that creature dies this turn, it deals 2 damage to each opponent.)[/i]
+
+Close-Quarters Shot
+rules_text: This spell deals 4 damage to target permanent. Then if another creature died this turn, this spell deals 1 damage to that permanent's controller. => Close-Quarters Shot deals 4 damage to target permanent. Then if another creature died this turn, this spell deals 1 damage to that permanent's controller.
+
+Rapid Broadside
+rules_text: This spell costs {1} less to cast as long as you control a Spacecraft.
+This spell deals 7 damage to target creature. If that creature would die this turn, exile it instead. => This spell costs {1} less to cast as long as you control a Spacecraft.
+Rapid Broadside deals 7 damage to target creature. If that creature would die this turn, exile it instead.
+
+Prime Curator
+rules_text: Vigilance
+When this creature enters, draw a card.
+Preserve—{4}{G} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i] => Vigilance
+When this creature enters, draw a card.
+Preserve {4}{G} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]
+
+Beginner's Luck
+rules_text: If you would look at cards on top of your library, instead look at that many plus one.
+{1}{U}, Sacrifice this enchantment: Until end of turn, if you would draw one or more cards, instead draw that many plus one.
+Preserve {3}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i] => You may look at an additional card each time you scry or surveil.
+{1}{U}, Sacrifice this enchantment: Until end of turn, if you would draw one or more cards, instead draw that many plus one.
+Preserve {3}{U} [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]
+
+Graverobber Unit
+rules_text: Menace
+Whenever you pay a Preserve cost, put a +1/+1 counter on this creature. => Menace
+Whenever you pay a preserve cost, put a +1/+1 counter on this creature.
+
+Necrofuel Interrogator
+rules_text: Menace
+Ward—Pay 2 life
+Whenever this creature attacks, choose target nonland card in your graveyard and target opponent. That player may pay X life or put X +1/+1 counters on this creature, where X is the mana value of the chosen card. Otherwise, that card gains Preserve {X} until end of turn. => Menace
+Ward—Pay 2 life
+Whenever this creature attacks, choose target nonland card in your graveyard and target opponent. That player may pay X life or put X +1/+1 counters on this creature, where X is the mana value of the chosen card. Otherwise, that card gains preserve {X} until end of turn.
+
+Vacuum Communion
+rules_text: Choose one —
+• Exile target creature.
+• Target player sacrifices a creature, then this spell deals damage to that player equal to the sacrificed creature's toughness.
+• Exile target player's graveyard. You gain life equal to the number of cards exiled this way. => Choose one —
+• Exile target creature.
+• Target player sacrifices a creature, then Vacuum Communion deals damage to that player equal to the sacrificed creature's toughness.
+• Exile target player's graveyard. You gain life equal to the number of cards exiled this way.
+
+Crackleblood Descendant
+rules_text: Whenever this creature deals noncombat damage to an opponent, it deals that much damage to each creature and planeswalker that player controls. [i](This includes Spiteful damage.)[/i]
+Spiteful 1 [i](When this creature dies, it deals 1 damage to each opponent.)[/i] => If this creature would deal noncombat damage to an opponent, it instead deals that much damage to that opponent and each permanent they control.
+Spiteful 1 [i](When this creature dies, it deals 1 damage to each opponent.)[/i]
+
+Hungering Furnace
+rules_text: Menace
+Whenever a creature dealt combat damage by this creature this turn dies, put a Spiteful 1 counter on this creature. [i](When this creature dies, it deals 1 damage to each opponent. Each instance of Spiteful triggers separately.)[/i] => Menace
+Whenever a creature dealt combat damage by this creature this turn dies, put a spiteful 1 counter on this creature. [i](When this creature dies, it deals 1 damage to each opponent. Each instance of Spiteful triggers separately.)[/i]
+
+Final Push
+rules_text: Creatures you control get +2/+1 until end of turn.
+This spell deals 1 damage to each permanent and player. => Creatures you control get +2/+1 until end of turn.
+Final Push deals 1 damage to each permanent and player.
+
+Jukorkorek, Emissary
+rules_text: Flying
+Instant and sorcery cards put into your graveyard from your library this turn have Preserve {X}, where X is their mana value. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i] => Flying
+Instant and sorcery cards put into your graveyard from your library this turn have preserve {X}, where X is their mana value. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i]
+
+Frixel, Soul-Eater
+rules_text: Whenever Frixel attacks, target creature you control gains Spiteful 3 until the beginning of your next turn. [i](When that creature dies, it deals 3 damage to each opponent.)[/i]
+At the beginning of your end step, you may sacrifice another creature. If you do, draw a card. Then if two or more creatures died this turn, put a +1/+1 counter on Frixel. => Whenever Frixel attacks, target creature you control gains spiteful 3 until the beginning of your next turn. [i](When that creature dies, it deals 3 damage to each opponent.)[/i]
+At the beginning of your end step, you may sacrifice another creature. If you do, draw a card. Then if two or more creatures died this turn, put a +1/+1 counter on Frixel.
+
+Lord of Fracture
+rules_text: Whenever you cast a spell or play a land from your graveyard or exile, put a charge counter on this creature.
+Remove two charge counters from this creature: Target creature gets -2/-2 until end of turn. Activate only once each turn. => Whenever you play a land or cast a spell from a graveyard or exile, put a charge counter on this creature.
+Remove two charge counters from this creature: Target creature gets -2/-2 until end of turn. Activate only once each turn.
+
+Arry, Confident Champion
+rules_text: Haste, first strike
+Activated abilities of Equipment you control that target Arry cost {1} less to activate. 
+Whenever Arry is tapped to crew or station a Vehicle or Spacecraft, that Vehicle or Spacecraft gains haste and first strike until end of turn. => Haste, first strike
+Equip abilities you activate that target Arry cost {2} less to activate.
+Arry crews and stations as if his power were 2 greater. When he does, that Vehicle or Spacecraft gains haste and first strike until end of turn.
+
+Queen Kilops of Evyal
+rules_text: Queen Kilops can only attack alone.
+Blue and green spells you cast cost {1} less to cast.
+Artifacts and nonbasic lands enter tapped. => Queen Kilops can only attack alone.
+Each spell you cast that's blue or green costs {1} less to cast.
+Artifacts and nonbasic lands enter tapped.
+
+Hope, Rebirth Engine
+rules_text: When this permanent enters, shuffle your graveyard into your library, then draw a card.
+Noncreature artifact, battle, and planeswalker cards in your graveyard have Preserve {G}{U}. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i]
+Nonland creature and enchantment cards in your graveyard have Preserve {G}{W}. => When this permanent enters, shuffle your graveyard into your library, then draw a card.
+Noncreature, nonland cards in your graveyard that are artifacts, battles, or planeswalkers have preserve {G}{U}. [i](You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)[/i]
+Nonland creature and enchantment cards in your graveyard have preserve {G}{W}.
+
+Unstable Payload
+rules_text: Equipped creature has flying, “Whenever this creature deals combat damage to an opponent, destroy target artifact or enchantment that player controls” and Spiteful 3. [i](When that creature dies, it deals 3 damage to each opponent.)[/i]
+Equip {2}. This ability costs {1} less to activate if it targets a creature with flying. => Equipped creature has flying, “Whenever this creature deals combat damage to an opponent, destroy target artifact or enchantment that player controls” and spiteful 3. [i](When that creature dies, it deals 3 damage to each opponent.)[/i]
+Equip {2}. This ability costs {1} less to activate if it targets a creature with flying.
+
+Fleet's Arrival
+rules_text: This spell costs {1} less to cast for each Spacecraft and/or Vehicle you control.
+Choose X nonland targets. For each target, choose one —
+• Return that permanent to its owner's hand.
+• This spell deals 3 damage to that target. => This spell costs {1} less to cast for each Spacecraft and/or Vehicle you control.
+Choose X nonland targets. For each target, choose one —
+• Return that permanent to its owner's hand.
+• Fleet's Arrival deals 3 damage to that target.
+
+Power, At Any Cost
+rules_text: Each player discards their hand and draws four cards. Target creature you control gets +X/+X and gains lifelink and Spiteful X until end of turn, where X is the greatest mana value among artifact and creature cards a player discarded this way. [i](When that creature dies this turn, it deals X damage to each opponent.)[/i] => Each player discards their hand and draws four cards. Target creature you control gets +X/+X and gains lifelink and spiteful X until end of turn, where X is the greatest mana value among artifact and creature cards a player discarded this way. [i](When that creature dies this turn, it deals X damage to each opponent.)[/i]
+
+Cortex Explosion
+rules_text: This spell can't be countered.
+This spell deals 4 damage to any target.
+If a permanent dealt damage by this spell would die this turn, exile it instead.
+Until the end of your next turn, spells cast by a player dealt damage by this spell have “As an additional cost to cast this spell, discard a card.” => This spell can't be countered.
+Cortex Explosion deals 4 damage to any target.
+If a permanent dealt damage by this spell would die this turn, exile it instead.
+Until the end of your next turn, spells cast by a player dealt damage by this spell have “As an additional cost to cast this spell, discard a card.”
+
+Mobile Cannon Platform
+rules_text: Flying
+Whenever a creature with Spiteful is tapped to crew this vehicle, this vehicle gets +1/-1 until end of turn.
+Crew 2 [i](Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)[/i] => Flying
+Whenever a creature with spiteful is tapped to crew this vehicle, this vehicle gets +1/-1 until end of turn.
+Crew 2 [i](Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]
+
+Eternal Vigil
+rules_text: At the beginning of your upkeep, mill two cards, then choose a creature or planeswalker card in your graveyard. That card gains Preserve {X} until end of turn, where X is its mana value. [i](You may cast a copy of that card by exiling it from your graveyard and paying its preserve cost.)[/i] => At the beginning of your upkeep, mill two cards, then choose a creature or planeswalker card in your graveyard. That card gains preserve {X} until end of turn, where X is its mana value. [i](You may cast a copy of that card by exiling it from your graveyard and paying its preserve cost.)[/i] [i](You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)[/i]
+
+Roana Hansen, Malicious Heir
+rules_text: Ward—Pay 2 life
+At the beginning of your upkeep, create a 1/1 red and black Batterfly enchantment creature token with flying, haste, Spiteful 1, and “At end of combat, sacrifice this token.” [i](When that creature dies, it deals 1 damage to each opponent.)[/i] => Ward—Pay 2 life
+At the beginning of your upkeep, create a 1/1 red and black Batterfly enchantment creature token with flying, haste, spiteful 1, and “At end of combat, sacrifice this token.” [i](When that creature dies, it deals 1 damage to each opponent.)[/i]
+
+
+VERSION 7 CHANGELOG
 ====================
 
 Defensive Subroutine added.

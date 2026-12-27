@@ -5,7 +5,7 @@
 			<name>GXF</name>
 			<longname>Galaxy&apos;s Fate</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-13</releasedate>
+			<releasedate>2026-12-27</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -206,7 +206,7 @@ Whenever this creature attacks, if you control two or more artifacts, it gets +1
 			<name>Righteous Storm</name>
 			<text>Flash
 When this enchantment enters, it deals 5 damage to up to one target tapped creature.
-Whenever a creature attacks you, you gain 1 life.</text>
+At the beginning of your end step, if you&apos;ve cast an enchantment spell this turn, scry 1.</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/11.png" num="34">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -222,7 +222,7 @@ Whenever a creature attacks you, you gain 1 life.</text>
 		</card>
 		<card>
 			<name>Ice World Imprisonment</name>
-			<text>When Sanctum of Repression enters, exile target nonland permanent you don&apos;t control until Sanctum of Repression leaves the battlefield if you control three or more enchantments or that permanent&apos;s mana value is 3 or less.</text>
+			<text>When this permanent enters, exile target nonland permanent you don&apos;t control until this permanent leaves the battlefield if you control three or more enchantments or that permanent&apos;s mana value is 3 or less.</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/12.png" num="20">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -751,7 +751,7 @@ Preserve {2}{B}{B} (You may cast a copy of this card by exiling this card from y
 		</card>
 		<card>
 			<name>Coup de Grace</name>
-			<text>This spell deals 1 damage to any target. This spell deals 3 damage this way instead if that target is a permanent that was dealt damage this turn.
+			<text>Coup de Grace deals 1 damage to any target. Coup de Grace deals 3 damage this way instead if that target is a permanent that was dealt damage this turn.
 You gain life equal to the damage dealt this way.</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/42.png" num="88">GXF</set>
 			<prop>
@@ -947,7 +947,7 @@ Whenever an artifact you control leaves the battlefield, this creature gets +1/+
 		</card>
 		<card>
 			<name>Circuit Overload</name>
-			<text>This spell deals 2 damage to any target. If a player or noncreature permanent is dealt damage this way, scry 1.</text>
+			<text>Circuit Overload deals 2 damage to any target. If a player or noncreature permanent is dealt damage this way, scry 1.</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/53.png" num="126">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -998,9 +998,9 @@ Whenever an artifact you control leaves the battlefield, this creature gets +1/+
 		<card>
 			<name>Trigger the Detonator</name>
 			<text>Choose one —
-• This spell deals 2 damage to target permanent.
+• Trigger the Detonator deals 2 damage to target permanent.
 • Exile target artifact.
-• Target creature you control gains Spiteful 2 until end of turn. (When that creature dies this turn, it deals 2 damage to each opponent.)</text>
+• Target creature you control gains spiteful 2 until end of turn. (When that creature dies this turn, it deals 2 damage to each opponent.)</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/56.png" num="158">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1016,7 +1016,7 @@ Whenever an artifact you control leaves the battlefield, this creature gets +1/+
 		</card>
 		<card>
 			<name>Close-Quarters Shot</name>
-			<text>This spell deals 4 damage to target permanent. Then if another creature died this turn, this spell deals 1 damage to that permanent&apos;s controller.</text>
+			<text>Close-Quarters Shot deals 4 damage to target permanent. Then if another creature died this turn, this spell deals 1 damage to that permanent&apos;s controller.</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/57.png" num="127">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1033,7 +1033,7 @@ Whenever an artifact you control leaves the battlefield, this creature gets +1/+
 		<card>
 			<name>Rapid Broadside</name>
 			<text>This spell costs {1} less to cast as long as you control a Spacecraft.
-This spell deals 7 damage to target creature. If that creature would die this turn, exile it instead.</text>
+Rapid Broadside deals 7 damage to target creature. If that creature would die this turn, exile it instead.</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/58.png" num="154">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1124,7 +1124,7 @@ Crew 1</text>
 			<name>Prime Curator</name>
 			<text>Vigilance
 When this creature enters, draw a card.
-Preserve—{4}{G} (You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)</text>
+Preserve {4}{G} (You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)</text>
 			<set rarity="common" picurl="https://Opacana.github.io/sets/GXF-files/img/63.png" num="189">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1579,7 +1579,7 @@ When this creature enters, create two colorless 1/1 Construct artifact creatures
 		</card>
 		<card>
 			<name>Beginner&apos;s Luck</name>
-			<text>If you would look at cards on top of your library, instead look at that many plus one.
+			<text>You may look at an additional card each time you scry or surveil.
 {1}{U}, Sacrifice this enchantment: Until end of turn, if you would draw one or more cards, instead draw that many plus one.
 Preserve {3}{U} (You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/88.png" num="46">GXF</set>
@@ -1673,7 +1673,7 @@ Whenever another creature with flying enters under your control, you may pay 1 l
 		<card>
 			<name>Graverobber Unit</name>
 			<text>Menace
-Whenever you pay a Preserve cost, put a +1/+1 counter on this creature.</text>
+Whenever you pay a preserve cost, put a +1/+1 counter on this creature.</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/93.png" num="97">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1751,7 +1751,7 @@ When this creature enters, choose one —
 			<name>Necrofuel Interrogator</name>
 			<text>Menace
 Ward—Pay 2 life
-Whenever this creature attacks, choose target nonland card in your graveyard and target opponent. That player may pay X life or put X +1/+1 counters on this creature, where X is the mana value of the chosen card. Otherwise, that card gains Preserve {X} until end of turn.</text>
+Whenever this creature attacks, choose target nonland card in your graveyard and target opponent. That player may pay X life or put X +1/+1 counters on this creature, where X is the mana value of the chosen card. Otherwise, that card gains preserve {X} until end of turn.</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/97.png" num="104">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1805,7 +1805,7 @@ Exile this enchantment, Pay 2 life: Draw a card.</text>
 			<name>Vacuum Communion</name>
 			<text>Choose one —
 • Exile target creature.
-• Target player sacrifices a creature, then this spell deals damage to that player equal to the sacrificed creature&apos;s toughness.
+• Target player sacrifices a creature, then Vacuum Communion deals damage to that player equal to the sacrificed creature&apos;s toughness.
 • Exile target player&apos;s graveyard. You gain life equal to the number of cards exiled this way.</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/100.png" num="117">GXF</set>
 			<prop>
@@ -1841,7 +1841,7 @@ Remove a charge counter from this creature: Put a +1/+1 counter on this creature
 		</card>
 		<card>
 			<name>Crackleblood Descendant</name>
-			<text>Whenever this creature deals noncombat damage to an opponent, it deals that much damage to each creature and planeswalker that player controls. (This includes Spiteful damage.)
+			<text>If this creature would deal noncombat damage to an opponent, it instead deals that much damage to that opponent and each permanent they control.
 Spiteful 1 (When this creature dies, it deals 1 damage to each opponent.)</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/102.png" num="132">GXF</set>
 			<prop>
@@ -1896,7 +1896,7 @@ Whenever Wini deals combat damage to an opponent, you may remove a charge counte
 		<card>
 			<name>Hungering Furnace</name>
 			<text>Menace
-Whenever a creature dealt combat damage by this creature this turn dies, put a Spiteful 1 counter on this creature. (When this creature dies, it deals 1 damage to each opponent. Each instance of Spiteful triggers separately.)</text>
+Whenever a creature dealt combat damage by this creature this turn dies, put a spiteful 1 counter on this creature. (When this creature dies, it deals 1 damage to each opponent. Each instance of Spiteful triggers separately.)</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/105.png" num="144">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -1968,7 +1968,7 @@ Equip {3}. This ability costs {2} less to activate if it targets an artifact cre
 		<card>
 			<name>Final Push</name>
 			<text>Creatures you control get +2/+1 until end of turn.
-This spell deals 1 damage to each permanent and player.</text>
+Final Push deals 1 damage to each permanent and player.</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/109.png" num="140">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -2267,7 +2267,7 @@ Whenever this creature attacks, each other creature you control gets +2/+2 until
 		<card>
 			<name>Jukorkorek, Emissary</name>
 			<text>Flying
-Instant and sorcery cards put into your graveyard from your library this turn have Preserve {X}, where X is their mana value. (You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)</text>
+Instant and sorcery cards put into your graveyard from your library this turn have preserve {X}, where X is their mana value. (You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)</text>
 			<set rarity="rare" picurl="https://Opacana.github.io/sets/GXF-files/img/126.png" num="64">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -2319,7 +2319,7 @@ Whenever you cast a spell from a graveyard or exile, put a +1/+1 counter on up t
 		</card>
 		<card>
 			<name>Frixel, Soul-Eater</name>
-			<text>Whenever Frixel attacks, target creature you control gains Spiteful 3 until the beginning of your next turn. (When that creature dies, it deals 3 damage to each opponent.)
+			<text>Whenever Frixel attacks, target creature you control gains spiteful 3 until the beginning of your next turn. (When that creature dies, it deals 3 damage to each opponent.)
 At the beginning of your end step, you may sacrifice another creature. If you do, draw a card. Then if two or more creatures died this turn, put a +1/+1 counter on Frixel.</text>
 			<set rarity="rare" picurl="https://Opacana.github.io/sets/GXF-files/img/129.png" num="95">GXF</set>
 			<prop>
@@ -2337,7 +2337,7 @@ At the beginning of your end step, you may sacrifice another creature. If you do
 		</card>
 		<card>
 			<name>Lord of Fracture</name>
-			<text>Whenever you cast a spell or play a land from your graveyard or exile, put a charge counter on this creature.
+			<text>Whenever you play a land or cast a spell from a graveyard or exile, put a charge counter on this creature.
 Remove two charge counters from this creature: Target creature gets -2/-2 until end of turn. Activate only once each turn.</text>
 			<set rarity="rare" picurl="https://Opacana.github.io/sets/GXF-files/img/130.png" num="103">GXF</set>
 			<prop>
@@ -2701,8 +2701,8 @@ When Rajakoli enters, if you cast her and you have twenty or more cards in your 
 		<card>
 			<name>Arry, Confident Champion</name>
 			<text>Haste, first strike
-Activated abilities of Equipment you control that target Arry cost {1} less to activate. 
-Whenever Arry is tapped to crew or station a Vehicle or Spacecraft, that Vehicle or Spacecraft gains haste and first strike until end of turn.</text>
+Equip abilities you activate that target Arry cost {2} less to activate.
+Arry crews and stations as if his power were 2 greater. When he does, that Vehicle or Spacecraft gains haste and first strike until end of turn.</text>
 			<set rarity="mythic" picurl="https://Opacana.github.io/sets/GXF-files/img/150.png" num="123">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -2738,7 +2738,7 @@ Spells opponents cast during your turn cost an extra 3 life to cast.</text>
 		<card>
 			<name>Queen Kilops of Evyal</name>
 			<text>Queen Kilops can only attack alone.
-Blue and green spells you cast cost {1} less to cast.
+Each spell you cast that&apos;s blue or green costs {1} less to cast.
 Artifacts and nonbasic lands enter tapped.</text>
 			<set rarity="mythic" picurl="https://Opacana.github.io/sets/GXF-files/img/152.png" num="190">GXF</set>
 			<prop>
@@ -2757,8 +2757,8 @@ Artifacts and nonbasic lands enter tapped.</text>
 		<card>
 			<name>Hope, Rebirth Engine</name>
 			<text>When this permanent enters, shuffle your graveyard into your library, then draw a card.
-Noncreature artifact, battle, and planeswalker cards in your graveyard have Preserve {G}{U}. (You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)
-Nonland creature and enchantment cards in your graveyard have Preserve {G}{W}.</text>
+Noncreature, nonland cards in your graveyard that are artifacts, battles, or planeswalkers have preserve {G}{U}. (You may cast a copy of a card with Preserve by exiling it from your graveyard and paying its preserve cost.)
+Nonland creature and enchantment cards in your graveyard have preserve {G}{W}.</text>
 			<set rarity="mythic" picurl="https://Opacana.github.io/sets/GXF-files/img/153.png" num="176">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -2861,7 +2861,7 @@ Permanent spells you cast cost {1} less to cast.</text>
 		</card>
 		<card>
 			<name>Unstable Payload</name>
-			<text>Equipped creature has flying, &quot;Whenever this creature deals combat damage to an opponent, destroy target artifact or enchantment that player controls&quot; and Spiteful 3. (When that creature dies, it deals 3 damage to each opponent.)
+			<text>Equipped creature has flying, &quot;Whenever this creature deals combat damage to an opponent, destroy target artifact or enchantment that player controls&quot; and spiteful 3. (When that creature dies, it deals 3 damage to each opponent.)
 Equip {2}. This ability costs {1} less to activate if it targets a creature with flying.</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/159.png" num="233">GXF</set>
 			<prop>
@@ -3043,7 +3043,7 @@ Whenever Svania or another creature you control dies, you gain 1 life. Then if t
 			<text>This spell costs {1} less to cast for each Spacecraft and/or Vehicle you control.
 Choose X nonland targets. For each target, choose one —
 • Return that permanent to its owner&apos;s hand.
-• This spell deals 3 damage to that target.</text>
+• Fleet&apos;s Arrival deals 3 damage to that target.</text>
 			<set rarity="rare" picurl="https://Opacana.github.io/sets/GXF-files/img/169.png" num="208">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -3477,7 +3477,7 @@ Whenever an opponent loses life, put that many charge counters on an artifact yo
 		</card>
 		<card>
 			<name>Power, At Any Cost</name>
-			<text>Each player discards their hand and draws four cards. Target creature you control gets +X/+X and gains lifelink and Spiteful X until end of turn, where X is the greatest mana value among artifact and creature cards a player discarded this way. (When that creature dies this turn, it deals X damage to each opponent.)</text>
+			<text>Each player discards their hand and draws four cards. Target creature you control gets +X/+X and gains lifelink and spiteful X until end of turn, where X is the greatest mana value among artifact and creature cards a player discarded this way. (When that creature dies this turn, it deals X damage to each opponent.)</text>
 			<set rarity="rare" picurl="https://Opacana.github.io/sets/GXF-files/img/195.png" num="223">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -3703,7 +3703,7 @@ Search your library for a card, put it into your hand, then shuffle.</text>
 		<card>
 			<name>Cortex Explosion</name>
 			<text>This spell can&apos;t be countered.
-This spell deals 4 damage to any target.
+Cortex Explosion deals 4 damage to any target.
 If a permanent dealt damage by this spell would die this turn, exile it instead.
 Until the end of your next turn, spells cast by a player dealt damage by this spell have &quot;As an additional cost to cast this spell, discard a card.&quot;</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/208.png" num="131">GXF</set>
@@ -3722,7 +3722,7 @@ Until the end of your next turn, spells cast by a player dealt damage by this sp
 		<card>
 			<name>Mobile Cannon Platform</name>
 			<text>Flying
-Whenever a creature with Spiteful is tapped to crew this vehicle, this vehicle gets +1/-1 until end of turn.
+Whenever a creature with spiteful is tapped to crew this vehicle, this vehicle gets +1/-1 until end of turn.
 Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/209.png" num="148">GXF</set>
 			<prop>
@@ -3776,7 +3776,7 @@ Preserve {4}{G} (You may cast a copy of this card by exiling this card from your
 		</card>
 		<card>
 			<name>Eternal Vigil</name>
-			<text>At the beginning of your upkeep, mill two cards, then choose a creature or planeswalker card in your graveyard. That card gains Preserve {X} until end of turn, where X is its mana value. (You may cast a copy of that card by exiling it from your graveyard and paying its preserve cost.)</text>
+			<text>At the beginning of your upkeep, mill two cards, then choose a creature or planeswalker card in your graveyard. That card gains preserve {X} until end of turn, where X is its mana value. (You may cast a copy of that card by exiling it from your graveyard and paying its preserve cost.) (You may cast a copy of this card by exiling this card from your graveyard and paying its preserve cost.)</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/212.png" num="169">GXF</set>
 			<prop>
 				<layout>normal</layout>
@@ -3860,7 +3860,7 @@ Whenever this creature attacks, surveil 2.</text>
 		<card>
 			<name>Roana Hansen, Malicious Heir</name>
 			<text>Ward—Pay 2 life
-At the beginning of your upkeep, create a 1/1 red and black Batterfly enchantment creature token with flying, haste, Spiteful 1, and &quot;At end of combat, sacrifice this token.&quot; (When that creature dies, it deals 1 damage to each opponent.)</text>
+At the beginning of your upkeep, create a 1/1 red and black Batterfly enchantment creature token with flying, haste, spiteful 1, and &quot;At end of combat, sacrifice this token.&quot; (When that creature dies, it deals 1 damage to each opponent.)</text>
 			<set rarity="uncommon" picurl="https://Opacana.github.io/sets/GXF-files/img/217.png" num="226">GXF</set>
 			<prop>
 				<layout>normal</layout>
